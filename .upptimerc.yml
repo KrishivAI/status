@@ -1,0 +1,41 @@
+# Krishiv status page. Configuration: https://upptime.js.org/docs/configuration
+owner: KrishivAI
+repo: status
+
+sites:
+  - name: Website
+    slug: website
+    url: https://krishiv.ai
+  - name: Documentation
+    slug: docs
+    url: https://krishiv.ai/docs
+  - name: PyPI package page
+    slug: pypi
+    url: https://pypi.org/project/krishiv/
+  - name: GitHub Releases
+    slug: github-releases
+    url: https://github.com/KrishivAI/krishiv-engine/releases
+  # Add after the Krishiv 0.3.1 release publishes the one-line installer:
+  # - name: Installer
+  #   slug: installer
+  #   url: https://krishiv.ai/install.sh
+
+status-website:
+  # On github.io the site lives under /status. With a custom domain, replace baseUrl by cname
+  # and drop the /status prefix from the paths below.
+  baseUrl: /status
+  name: Krishiv Status
+  logoUrl: /status/mark-dark-flat.svg
+  favicon: /status/favicon.svg
+  faviconSvg: /status/favicon.svg
+  theme: dark
+  themeUrl: /status/krishiv.css
+  introTitle: "Krishiv status"
+  introMessage: "Whether krishiv.ai, its documentation and the Krishiv download pages answer. Checked from GitHub Actions."
+  navbar:
+    - title: Status
+      href: /status/
+    - title: krishiv.ai
+      href: https://krishiv.ai
+    - title: Incidents
+      href: https://github.com/$OWNER/$REPO/issues
