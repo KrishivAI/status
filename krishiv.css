@@ -1,0 +1,32 @@
+/* Krishiv colours: near-black ground, one gold accent; status colours only mean state. */
+:root {
+  --body-background-color: #0a0b0c;
+  --body-text-color: #ffffff;
+  --card-background-color: #151719;
+  --card-border-color: #2a2e33;
+  --nav-background-color: #0a0b0c;
+  --nav-border-bottom-color: #2a2e33;
+  --nav-current-border-bottom-color: #d4af37;
+  --code-background-color: #151719;
+  --code-color: #ffffff;
+  --up-border-left-color: #20bf6b;
+  --down-border-left-color: #eb3b5a;
+  --down-background-color: #4a1019;
+  --degraded-border-left-color: #f7b731;
+  --tag-color: #0a0b0c;
+  --tag-up-background-color: #20bf6b;
+  --tag-down-background-color: #eb3b5a;
+  --tag-degraded-background-color: #f7b731;
+  --change-background-color: #f7b731;
+  --error-button-border-color: #d4af37;
+  --error-button-background-color: #d4af37;
+  --error-button-color: #0a0b0c;
+  --submit-button-border-color: #d4af37;
+  --submit-button-background-color: #d4af37;
+  --submit-button-color: #0a0b0c;
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+a {
+  color: #d4af37;
+}
