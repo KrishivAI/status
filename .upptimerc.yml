@@ -21,15 +21,17 @@ sites:
   #   url: https://krishiv.ai/install.sh
 
 status-website:
+  # The asset addresses below are absolute on purpose: the site build follows relative ones, writes a
+  # 404 folder under each name and then cannot copy the file over it.
   # On github.io the site lives under /status. With a custom domain, replace baseUrl by cname
-  # and drop the /status prefix from the paths below.
+  # and change the addresses below to it.
   baseUrl: /status
   name: Krishiv Status
-  logoUrl: /status/mark-dark-flat.svg
-  favicon: /status/favicon.svg
-  faviconSvg: /status/favicon.svg
+  logoUrl: https://krishivai.github.io/status/mark-dark-flat.svg
+  favicon: https://krishivai.github.io/status/favicon.svg
+  faviconSvg: https://krishivai.github.io/status/favicon.svg
   theme: dark
-  themeUrl: /status/krishiv.css
+  themeUrl: https://krishivai.github.io/status/krishiv.css
   introTitle: "Krishiv status"
   introMessage: "Whether krishiv.ai, its documentation and the Krishiv download pages answer. Checked from GitHub Actions."
   navbar:
